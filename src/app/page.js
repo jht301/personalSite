@@ -8,7 +8,7 @@ import PixelIcon from '@/components/PixelIcon';
 import { CARTRIDGES, CONTACT_CARTRIDGE, SECRET_CARTRIDGE, DEFAULT_AMBIENT } from '@/data/cartridges';
 import HomeContent from '@/components/sections/HomeContent';
 import AboutContent from '@/components/sections/AboutContent';
-import JackalContent from '@/components/sections/JackalContent';
+import JakkalContent from '@/components/sections/JakkalContent';
 import ProjectsContent from '@/components/sections/ProjectsContent';
 import ContactContent from '@/components/sections/ContactContent';
 import GamesContent from '@/components/sections/GamesContent';
@@ -79,7 +79,7 @@ export default function Home() {
 
     switch (activeCartridge.id) {
       case 'about': return <AboutContent />;
-      case 'jackal': return <JackalContent />;
+      case 'jakkal': return <JakkalContent />;
       case 'projects': return <ProjectsContent />;
       case 'games': return <GamesContent />;
       case 'lab': return <LabContent />;

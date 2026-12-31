@@ -44,9 +44,9 @@ export default function AboutContent() {
         <SubHeading>Lately</SubHeading>
         <PixelList
           items={[
-            'Building two browser games: a 3D action RPG and a grid-based battler',
+            'Building three browser games: a story RPG that teaches Japanese, a 3D action RPG and a grid-based battler',
             'Shipping small apps and data tools, from critic matching to job tracking',
-            'Designing and launching websites for brands, restaurants and foundations',
+            'Designing and launching websites',
           ]}
         />
       </Panel>
