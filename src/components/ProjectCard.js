@@ -4,9 +4,7 @@ import { PixelLink } from './SectionFrame';
 const STATUS_DOT = {
   Live: 'bg-emerald-400',
   'In production': 'bg-emerald-400',
-  'In testing': 'bg-amber-400',
   'In development': 'bg-amber-400',
-  Research: 'bg-sky-400',
 };
 
 // `image.shape` is 'wide' (a banner across the top of the card) or

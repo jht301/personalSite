@@ -2,6 +2,24 @@
 
 export const GAMES = [
   {
+    title: 'The Traveler',
+    tagline: 'A story RPG that teaches you Japanese as your translator breaks down.',
+    status: 'In development',
+    url: 'https://thetraveler.jackhterzi.workers.dev/',
+    linkLabel: 'Play in browser',
+    image: { src: '/projects/traveler.jpg', alt: 'The Traveler: the player in pink glasses on a wooden bridge in front of a village shrine', shape: 'wide' },
+    description:
+      'You are a time traveler who lands in a Japanese mountain village in 1955 with Pip, a pair of talking translation glasses. Pip slowly breaks as the story goes on, so bit by bit you rely on real Japanese instead of his translations.',
+    highlights: [
+      '25 chapters, from a 1955 village to 1950s Tokyo and the present day',
+      'Japanese that grows from beginner (JLPT N5) towards advanced (N1)',
+      'Learn by talking, running errands and working jobs, with no drills',
+      'A 3D world with a stop-motion puppet cast and a 1955 film look',
+      'Plays on desktop and touch, with an Android build',
+    ],
+    stack: ['JavaScript', 'Three.js', 'Phaser', 'Vite', 'Capacitor', 'Cloudflare Workers'],
+  },
+  {
     title: 'Wildcard Ruins',
     tagline: '3D action RPG where your deck is your mana.',
     status: 'In development',
@@ -58,20 +76,6 @@ export const TOOLS = [
     stack: ['Next.js', 'TypeScript', 'Django', 'PostgreSQL', 'Celery'],
   },
   {
-    title: 'Blank Slate',
-    tagline: 'Goals, daily tasks and a journal that play like a game.',
-    status: 'In testing',
-    description:
-      'A mobile app for tracking long-term goals, daily tasks and a daily journal. Streaks, points, levels and achievements keep the momentum going, and everything syncs across devices.',
-    highlights: [
-      '45+ achievements across seven categories',
-      'Ten levels, from Newcomer to Grandmaster',
-      'Morning goal reminders and evening journal prompts',
-      'A momentum score for every goal',
-    ],
-    stack: ['Flutter', 'Dart', 'Firebase', 'GitHub Actions'],
-  },
-  {
     title: 'Legal Jobs Tracker',
     tagline: 'Daily watch on law-firm hiring.',
     status: 'In production',
@@ -85,40 +89,14 @@ export const TOOLS = [
     ],
     stack: ['Python', 'Selenium', 'PostgreSQL', 'Docker'],
   },
-  {
-    title: 'Strategy Backtesting Lab',
-    tagline: 'Testing day-trading ideas against five years of market data.',
-    status: 'Research',
-    description:
-      'A research harness that runs trading ideas against historical US share prices, with realistic costs and stop-losses, then checks whether they still hold up on years the rules never saw. Research only, not financial advice.',
-    highlights: [
-      'Five-minute price bars for roughly 4,000 heavily traded US companies',
-      'Around 90 signals per company per day',
-      'Walk-forward testing on unseen years',
-      'Experiments with language models reading the morning headlines',
-    ],
-    stack: ['Python', 'pandas', 'LightGBM', 'SQLite'],
-  },
 ];
 
 export const WEBSITES = [
-  {
-    title: 'Bola',
-    url: 'https://www.shopbola.com/',
-    blurb: 'Protection. Power. Strength. An e-commerce brand offering luxury athletic apparel.',
-    image: '/websites/bola.png',
-  },
   {
     title: 'Jakkal Games',
     url: 'https://www.jakkal.games/',
     blurb: 'Where Creation is Play. Jakkal lets kids describe an idea, play it instantly, and share it with friends to remix and compete.',
     image: '/websites/jakkal.png',
-  },
-  {
-    title: 'Siena',
-    url: 'https://www.sienany.com/',
-    blurb: 'An elegant restaurant and bar in New York featuring refined Kosher, Italian-inspired cuisine and a curated dining experience.',
-    image: '/websites/siena.png',
   },
   {
     title: 'Darmoni Foundation',

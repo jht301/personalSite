@@ -19,7 +19,7 @@ const SPRITES = {
     '.###.##.###.',
   ],
   // Pointy-eared jackal
-  jackal: [
+  jakkal: [
     '.#........#.',
     '.##......##.',
     '.###....###.',

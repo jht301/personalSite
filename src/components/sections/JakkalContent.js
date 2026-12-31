@@ -1,7 +1,7 @@
 import SectionFrame, { SubHeading, PixelList, Panel } from '../SectionFrame';
 import { CARTRIDGES } from '@/data/cartridges';
 
-const cart = CARTRIDGES.find((c) => c.id === 'jackal');
+const cart = CARTRIDGES.find((c) => c.id === 'jakkal');
 
 const SHOTS = [
   { src: '/jakkal/landing.png', alt: 'Jakkal landing page' },
@@ -9,11 +9,11 @@ const SHOTS = [
   { src: '/jakkal/gameplay.png', alt: 'Jakkal gameplay' },
 ];
 
-export default function JackalContent() {
+export default function JakkalContent() {
   return (
-    <SectionFrame title="Jackal Games" kicker="AI GAME CREATION" icon={cart.icon} accent={cart.accent}>
+    <SectionFrame title="Jakkal Games" kicker="AI GAME CREATION" icon={cart.icon} accent={cart.accent}>
       <p className="text-lg desk:text-xl font-bold text-(--accent) max-w-3xl">
-        Jackal is an exploration into AI-enabled game creation, where play itself is the act of creation.
+        Jakkal is an exploration into AI-enabled game creation, where play itself is the act of creation.
       </p>
 
       <div className="grid gap-6 min-[1000px]:grid-cols-2">
