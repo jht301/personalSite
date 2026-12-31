@@ -1,5 +1,6 @@
 import SectionFrame, { SubHeading, PixelList, Panel } from '../SectionFrame';
 import { CARTRIDGES } from '@/data/cartridges';
+import { EXPERIENCE, EDUCATION } from '@/data/experience';
 
 const cart = CARTRIDGES.find((c) => c.id === 'about');
 
@@ -29,14 +30,10 @@ export default function AboutContent() {
         </Panel>
 
         <Panel>
-          <SubHeading>Background</SubHeading>
-          <PixelList
-            items={[
-              'Product operations leadership',
-              'Consulting & startup work',
-              'Extensive experience in games',
-            ]}
-          />
+          <SubHeading>Education</SubHeading>
+          <p className="font-bold text-white">{EDUCATION.school}</p>
+          <p>{EDUCATION.degree}</p>
+          <p className="text-sm text-zinc-400 mt-1">{EDUCATION.dates}</p>
         </Panel>
       </div>
 
@@ -49,6 +46,26 @@ export default function AboutContent() {
             'Designing and launching websites',
           ]}
         />
+      </Panel>
+
+      <Panel>
+        <SubHeading>Experience</SubHeading>
+        <ol className="space-y-6">
+          {EXPERIENCE.map((job) => (
+            <li key={`${job.company}-${job.dates}`}>
+              <div className="flex flex-col min-[1000px]:flex-row min-[1000px]:items-baseline min-[1000px]:justify-between gap-x-4">
+                <h4 className="font-bold text-white">{job.role}</h4>
+                <span className="text-sm text-zinc-400 shrink-0">{job.dates}</span>
+              </div>
+              <p className="font-semibold text-(--accent)">{job.company}</p>
+              {job.points && (
+                <div className="mt-2 text-sm desk:text-base">
+                  <PixelList items={job.points} />
+                </div>
+              )}
+            </li>
+          ))}
+        </ol>
       </Panel>
 
       <p className="text-sm italic text-zinc-300 border-l-4 border-(--accent) pl-4">
