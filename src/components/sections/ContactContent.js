@@ -3,7 +3,7 @@ import SectionFrame from '../SectionFrame';
 import { CONTACT_CARTRIDGE } from '@/data/cartridges';
 
 const LINKS = [
-  { label: 'Email Me', href: 'mailto:jhterzi@gmail.com', Icon: Mail, external: false },
+  { label: 'Email Me', href: 'mailto:jackhterzi@gmail.com', Icon: Mail, external: false },
   { label: 'LinkedIn', href: 'https://www.linkedin.com/in/jht301/', Icon: Linkedin, external: true },
   { label: 'GitHub', href: 'https://github.com/jht301', Icon: Github, external: true },
 ];
